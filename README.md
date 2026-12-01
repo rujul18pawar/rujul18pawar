@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**rujul18pawar/rujul18pawar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Rujul Pawar! 👋
 
-Here are some ideas to get you started:
+🎓 Computer Science and Engineering Student  
+💻 Aspiring Data Scientist | Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Interested in Data Science and Machine Learning.
+- Learning Python, SQL and Data Analytics.
+- Building practical projects to improve my skills.
+- Exploring opportunities to collaborate and learn.
+
+## Technical Skills
+- **Programming:** Python, C, C++
+- **Data Analysis:** Pandas, Matplotlib
+- **Machine Learning:** Scikit-learn
+- **Database:** SQL
+- **Tools:** GitHub, Google Colab
+
+## My Projects
+- Iris Flower Classification
+- Car Price Prediction
+- Unemployment Rate Analysis
+- Expense Tracker
+
+## Connect With Me
+- LinkedIn: Add your LinkedIn profile URL here.
+- GitHub: https://github.com/rujul18pawar
+
+
